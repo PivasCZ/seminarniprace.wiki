@@ -42,7 +42,7 @@ Každá další etapa bude navazovat na předchozí a přinese konkrétní funk�
 
 | Etapa | Obsah | Stav |
 |---|---|---|
-| 1 – MVP | Vytvoření dvourozměrného pole, vykreslení bludiště a možnost opakování | Připraven zdrojový kód |
+| 1 – MVP | Vytvoření dvourozměrného pole, vykreslení bludiště a možnost opakování | Rozpracováno |
 | 2 | Náhodné generování bludiště pomocí algoritmu | Plánováno |
 | 3 | Nastavení velikosti bludiště uživatelem | Plánováno |
 | 4 | Vizuální vylepšení pomocí barev a znaků | Plánováno |
