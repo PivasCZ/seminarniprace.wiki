@@ -44,8 +44,6 @@ Projekt budeme vytvářet **iterativním a inkrementálním způsobem**. Nejprve
 | 6 | Automatické nalezení nejkratší cesty bludištěm | Plánováno |
 | 7 | Hlavní menu, nastavení, statistiky a dokončení aplikace | Plánováno |
 
-Po dokončení každé etapy program otestujeme, uložíme jeho aktuální verzi do GitHub repozitáře a doplníme dokumentaci.
-
 ### 2.1 Iterativní a inkrementální vývoj s prvky agilního přístupu
 
 Při vývoji projektu budeme využívat tři základní principy.
@@ -55,49 +53,6 @@ Při vývoji projektu budeme využívat tři základní principy.
 | **Iterativní vývoj** | Budeme se vracet k již vytvořenému programu, opravovat chyby a vylepšovat jeho funkčnost. |
 | **Inkrementální vývoj** | V každé etapě přidáme novou funkci, například generování bludiště nebo pohyb hráče. |
 | **Agilní přístup** | Podle výsledků testování a získaných zkušeností budeme moci upravovat plán dalších etap. |
-
-Připravený plán vývoje není neměnný. Pokud během programování zjistíme, že některá funkce vyžaduje další úpravy, můžeme změnit pořadí etap nebo přidat mezietapu.
-
-Důležité je, aby každá dokončená verze programu byla funkční a abychom dokázali vysvětlit její řešení.
-
-### 2.2 Průběh jedné vývojové iterace
-
-Každá etapa bude probíhat podle následujícího postupu:
-
-1. Stanovíme si cíl dané etapy.
-2. Navrhneme způsob řešení a potřebné datové struktury.
-3. Upravíme nebo rozšíříme zdrojový kód.
-4. Program spustíme a vyzkoušíme jeho funkčnost.
-5. Opravíme případné chyby.
-6. Uložíme funkční verzi do GitHub repozitáře.
-7. Doplníme dokumentaci a zhodnotíme dosažené výsledky.
-
-Při vývoji můžeme využívat také nástroje umělé inteligence, například pro vysvětlení algoritmů, hledání chyb nebo návrh testovacích scénářů.
-
-Veškerý vytvořený kód však musíme chápat a dokázat vysvětlit.
-
-### 2.3 Příklad agilního přístupu v našem projektu
-
-Předpokládejme, že při vytváření náhodného generátoru zjistíme, že některá vygenerovaná bludiště nejsou průchozí a neexistuje cesta mezi startem a cílem.
-
-V takovém případě bychom mohli upravit plán a před další etapou přidat kontrolu průchodnosti bludiště.
-
-Tato kontrola by zajistila, že každé vytvořené bludiště bude možné vyřešit.
-
-Jedná se pouze o příklad možné úpravy plánu, nikoliv o již provedenou změnu.
-
-### 2.4 Průběžná dokumentace vývoje
-
-Po dokončení každé etapy zaznamenáme:
-
-1. Co bylo cílem dané etapy.
-2. Jaké funkce jsme implementovali.
-3. Jaké datové struktury a algoritmy jsme použili.
-4. Jak jsme program testovali.
-5. Jaké chyby se objevily a jak jsme je vyřešili.
-6. Co plánujeme v následující etapě.
-
-Dokumentace bude postupně doplňována na GitHub Wiki.
 
 ---
 
