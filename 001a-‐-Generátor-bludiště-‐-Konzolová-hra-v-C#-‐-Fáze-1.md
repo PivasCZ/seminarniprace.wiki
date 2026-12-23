@@ -1,4 +1,4 @@
-# 999a – Generátor bludiště – konzolová aplikace v C# – fáze 1
+# Generátor bludiště – konzolová aplikace v C# – fáze 1
 
 ## 1. Popis problému a zadání
 
