@@ -32,10 +32,6 @@ Náhodné generování, interaktivní ovládání a další funkce budou přidá
 
 Projekt budeme vytvářet **iterativním a inkrementálním způsobem**. Nejprve vytvoříme jednoduchou funkční verzi programu, kterou budeme postupně rozšiřovat.
 
-První verze bude představovat MVP (*Minimum Viable Product*), tedy nejjednodušší funkční podobu aplikace.
-
-Každá další etapa bude navazovat na předchozí a přinese konkrétní funkční nebo vizuální vylepšení.
-
 ### Plán vývoje
 
 | Etapa | Obsah | Stav |
