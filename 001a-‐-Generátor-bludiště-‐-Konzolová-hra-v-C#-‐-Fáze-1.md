@@ -73,7 +73,7 @@ Jednotlivá políčka budou představována následujícími znaky:
 
 Program po spuštění vykreslí bludiště do konzole a zobrazí legendu jednotlivých znaků.
 
-Následně se uživatele zeptá, zda chce bludiště zobrazit znovu, nebo program ukončit.
+Následně se uživatele zeptá, zda chce bludiště zobrazit znovu.
 
 V této etapě zatím nebudeme řešit náhodné generování ani pohyb hráče.
 
@@ -87,11 +87,10 @@ Jediným vstupem bude volba, zda chce program opakovat.
 |---|---|
 | `again` | Textová proměnná určující opakování programu |
 | `a` | Opakované zobrazení bludiště |
-| `n` | Ukončení programu |
 
-Program bude akceptovat také velká písmena `A` a `N`.
+Program bude akceptovat také velká písmena `A`.
 
-Při zadání jiné hodnoty zobrazí chybovou hlášku a požádá uživatele o nový vstup.
+Při zadání jiné hodnoty se program ukončí.
 
 **Výstupem programu** bude textové bludiště, legenda použitých znaků a dotaz na opakování.
 
@@ -159,7 +158,7 @@ Algoritmus první etapy je poměrně jednoduchý.
 8. Pod bludištěm zobrazíme legendu.
 9. Zeptáme se uživatele, zda chce bludiště zobrazit znovu.
 10. Zkontrolujeme zadanou hodnotu.
-11. Při zadání `a` program zopakujeme, při zadání `n` ho ukončíme.
+11. Při zadání `a` program zopakujeme, při zadání jiné hodnoty ho ukončíme.
 
 Použití dvou vnořených cyklů umožňuje postupně procházet všechny řádky a sloupce bludiště.
 
@@ -169,8 +168,7 @@ Díky tomu nebude nutné vypisovat jednotlivé znaky ručně.
 
 Program využívá základní konstrukce jazyka C#, především proměnné, dvourozměrné pole, cykly a podmínky.
 
-Kód je určen pro konzolovou aplikaci C# s top-level statements.
-
+Kód je určen pro konzolovou aplikaci C#.
 ```csharp
 string again = "a";
 
@@ -178,9 +176,11 @@ while (again == "a")
 {
     Console.Clear();
 
-    Console.WriteLine("==============================");
-    Console.WriteLine("       GENERÁTOR BLUDIŠTĚ");
-    Console.WriteLine("==============================");
+    Console.WriteLine("*********************************");
+    Console.WriteLine("*******GENERÁTOR BLUDIŠTĚ********");
+    Console.WriteLine("*********************************");
+    Console.WriteLine("**********Petr Pivoňka***********");
+    Console.WriteLine("*********************************");
     Console.WriteLine();
 
     // 1. Vytvoření dvourozměrného pole bludiště
@@ -223,40 +223,33 @@ while (again == "a")
     Console.WriteLine();
 
     // 5. Možnost opakování programu
-    Console.Write("Chcete zobrazit bludiště znovu? (a/n): ");
-    again = (Console.ReadLine() ?? "n").ToLower();
-
-    // 6. Kontrola uživatelského vstupu
-    while (again != "a" && again != "n")
-    {
-        Console.Write("Neplatná volba! Zadejte a nebo n: ");
-        again = (Console.ReadLine() ?? "n").ToLower();
-    }
+    // Možnost opakování programu
+    Console.WriteLine();
+    Console.Write("Pro opakovaní programu stiskněte klavesu A. Poté potvrďte klavesou Enter: ");
+    again = Console.ReadLine() ?? "";
 }
 
-Console.WriteLine();
-Console.WriteLine("Program byl ukončen.");
 ```
 
 ### 3.6 Uživatelská příručka a ukázka běhu
 
 #### Spuštění programu
 
-1. Otevřeme projekt v prostředí Visual Studio Code.
-2. Spustíme konzolovou aplikaci.
-3. Program automaticky zobrazí připravené bludiště.
-4. Pod bludištěm se zobrazí legenda použitých znaků.
-5. Zadáním `a` můžeme bludiště zobrazit znovu.
-6. Zadáním `n` program ukončíme.
-
+1. Spustíme konzolovou aplikaci.
+2. Program automaticky zobrazí připravené bludiště.
+3. Pod bludištěm se zobrazí legenda použitých znaků.
+4. Zadáním `a` můžeme bludiště zobrazit znovu.
+5. Zadáním jiné hodnoty se program ukončí.
 #### Ukázka výstupu
 
 Předpokládaný výstup programu:
 
 ```text
-==============================
-       GENERÁTOR BLUDIŠTĚ
-==============================
+*********************************                                                                                                                                                                                                                                                                                      
+*******GENERÁTOR BLUDIŠTĚ********                                                                                                                                                                                                                                                                                      
+*********************************                                                                                                                                                                                                                                                                                      
+**********Petr Pivoňka***********                                                                                                                                                                                                                                                                                      
+*********************************
 
 # # # # # # # # # # #
 # S     #           #
@@ -275,22 +268,12 @@ Legenda:
 S = Start
 C = Cíl
 
-Chcete zobrazit bludiště znovu? (a/n):
+Pro opakovaní programu stiskněte klavesu A. Poté potvrďte klavesou Enter:
 ```
+Screenshot po spuštění programu
 
-#### Ukázka chybného vstupu
+<img width="531" height="459" alt="image" src="https://github.com/user-attachments/assets/af0a4a6c-c9dd-44cd-9277-20881a006c32" />
 
-Pokud uživatel zadá jinou hodnotu než `a` nebo `n`, program zobrazí chybovou hlášku.
-
-```text
-Chcete zobrazit bludiště znovu? (a/n): x
-Neplatná volba! Zadejte a nebo n: 5
-Neplatná volba! Zadejte a nebo n: a
-```
-
-Po zadání správné hodnoty program pokračuje.
-
-Skutečné screenshoty z běhu programu budou doplněny po jeho spuštění a otestování.
 
 ### 3.7 Testovací scénáře
 
@@ -300,14 +283,9 @@ Pro ověření správné funkčnosti programu připravíme následující testy.
 |---|---|---|
 | Spuštění programu | Bez vstupu | Zobrazí se bludiště o velikosti 11 × 11 |
 | Opakování | `a` | Bludiště se znovu vykreslí |
-| Ukončení | `n` | Program se ukončí |
-| Chybný vstup | `x` | Program zobrazí chybovou hlášku |
-| Číselný vstup | `123` | Program požádá o nové zadání |
 | Velké písmeno | `A` | Program zopakuje zobrazení |
-| Velké písmeno | `N` | Program se ukončí |
-| Prázdný vstup | Enter | Program požádá o správnou volbu |
-
-Tabulka obsahuje očekávané výsledky. Skutečné výsledky testování doplníme po vyzkoušení programu.
+| Prázdný vstup | Enter | Program se ukončí |
+| Ukončení | Jiná hodnota než je a | Program se ukončí |
 
 ### 3.8 Co bychom měli umět vysvětlit
 
@@ -324,21 +302,7 @@ Po dokončení první etapy bychom měli dokázat odpovědět na následující 
 9. Proč zatím používáme pevně definované bludiště?
 10. Jak bychom mohli program rozšířit o náhodné generování?
 
-### 3.9 Ukončení etapy a verzování
-
-Po dokončení implementace a úspěšném otestování uložíme první verzi programu do GitHub repozitáře.
-
-Každá další etapa bude mít vlastní commit, aby bylo možné sledovat postupný vývoj aplikace.
-
-Příklad zprávy prvního commitu:
-
-```text
-Etapa 1: MVP - vykreslení základního bludiště
-```
-
-Součástí první verze bude zdrojový kód `Program.cs` a odpovídající dokumentace na GitHub Wiki.
-
-### 3.10 Vyhodnocení etapy a aktualizace plánu
+### 3.9 Vyhodnocení etapy a aktualizace plánu
 
 První etapa je zaměřena na vytvoření jednoduchého funkčního základu aplikace.
 
@@ -348,13 +312,11 @@ Připravený program obsahuje dvourozměrné pole s bludištěm, jeho vykreslov�
 |---|---|
 | Plán etapy | Vytvoření a zobrazení základního bludiště |
 | Implementace | Připraven zdrojový kód s dvourozměrným polem a vykreslováním |
-| Výsledky testování | Doplníme po spuštění programu |
-| Zjištěné problémy | Doplníme podle výsledků testování |
-| Zpětná vazba | Zatím nebyla zaznamenána |
+| Výsledky testování | Základní program nemá žádné user chyby |
+| Zjištěné problémy | Problémy zatím nenastaly |
 | Změna původního plánu | Zatím žádná |
 | Následující krok | Implementace náhodného generování bludiště |
 
-Po ověření správné funkčnosti první verze budeme pokračovat další etapou.
 
 ---
 
