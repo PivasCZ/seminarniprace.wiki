@@ -272,7 +272,7 @@ Pro opakovaní programu stiskněte klavesu A. Poté potvrďte klavesou Enter:
 ```
 Screenshot po spuštění programu
 
-<img width="531" height="459" alt="image" src="https://github.com/user-attachments/assets/af0a4a6c-c9dd-44cd-9277-20881a006c32" />
+<img width="539" height="436" alt="image" src="https://github.com/user-attachments/assets/0d348ec2-e4d8-42a0-ae5a-b326a364317c" />
 
 
 ### 3.7 Testovací scénáře
