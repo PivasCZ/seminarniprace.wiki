@@ -2,11 +2,9 @@
 
 ## 1. Popis problému a zadání
 
-Bludiště představuje soustavu cest a stěn, ve které je úkolem najít cestu z počátečního bodu do cíle. Bludiště se často využívají v logických hrách, ale také při výuce programování, protože umožňují procvičit práci s poli, cykly, podmínkami a různými algoritmy.
+Bludiště představuje soustavu cest a stěn, ve které je úkolem najít cestu z počátečního bodu do cíle. 
 
 Cílem semestrálního projektu je vytvořit **konzolovou aplikaci v jazyce C#**, která bude schopna generovat bludiště a postupně nabídne další funkce, například nastavení jeho velikosti, pohyb hráče nebo automatické nalezení cesty k cíli.
-
-Program bude vyvíjen postupně v několika etapách. V první etapě vytvoříme jednoduché bludiště, které bude předem definované a zobrazí se v konzoli. V dalších etapách budeme aplikaci rozšiřovat o nové funkce a vylepšovat její vzhled i ovládání.
 
 ### Požadavky na výslednou aplikaci
 
